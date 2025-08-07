@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('nuage.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+.navbar {
+    background-image: url('nuage.jpg');
+    background-size: cover;
+    background-position: center;
+    transition: background-position 0.5s ease-in-out;
+  }
+  
+  .navbar:hover {
+    background-position: 100% 0;
+  }
+  
+  /* ou */
+  
+  .navbar {
+    background-image: url('nuage.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+  
+  @keyframes navbar-animation {
+    0% {
+      background-position: 0% 0;
+    }
+    100% {
+      background-position: 100% 0;
+    }
+  }
+  
+  .navbar:hover {
+    animation: navbar-animation 0.5s ease-in-out infinite;
+  }
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav li {
+    margin-right: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+#search-form {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#search-form input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 50%;
+}
+
+#search-form button[type="submit"] {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#search-form button[type="submit"]:hover {
+    background-color: #444;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em;
+}
+
+.meteo-actuelle {
+    background-color: #f7f7f7;
+    padding: 1em;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.previsions {
+    background-color: #f7f7f7;
+    padding: 1em;
+    border: 1px solid #ddd;
+}
+
+.previsions ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.previsions li {
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    clear: both;
+}

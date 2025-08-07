@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Météo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Météo</h1>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Prévisions</a></li>
+                <li><a href="#">Radar</a></li>
+            </ul>
+        </nav>
+        <form id="search-form">
+            <input type="text" id="ville" placeholder="Entrez votre ville">
+            <button type="submit">Rechercher</button>
+        </form>
+    </header>
+    <main>
+        <section class="meteo-actuelle">
+            <h2>Météo actuelle</h2>
+            <p>Température : <span id="temperature"></span></p>
+            <p>Conditions : <span id="conditions"></span></p>
+            <p>Humidité : <span id="humidity"></span></p>
+            <p>Vitesse du vent : <span id="wind-speed"></span></p>
+        </section>
+        <section class="previsions">
+            <h2>Prévisions</h2>
+            <ul>
+                <!-- Vous pouvez ajouter des éléments de liste pour afficher les prévisions -->
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Météo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+  
